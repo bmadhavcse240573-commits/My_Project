@@ -5,6 +5,7 @@
 function validateRegister() {
 
     const name = document.getElementById("fullname").value.trim();
+    const name = document.getElementById("fullname").value.trim();
     const email = document.getElementById("email").value.trim();
     const phone = document.getElementById("phone").value.trim();
     const gender = document.getElementById("gender").value;
